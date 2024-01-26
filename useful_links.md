@@ -13,3 +13,5 @@
 ## Models
 
 [PID Controllers in Unity3D](https://vazgriz.com/621/pid-controllers/)
+
+[Non-Euclidean Rendering Explained](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
