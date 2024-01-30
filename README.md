@@ -8,7 +8,6 @@ Welcome to our Code Snippets and Resources Repository! This repository is dedica
 - [Code Snippets](#code-snippets)
 - [PDF Books](#pdf-books)
 - [Contributing](#contributing)
-- [License](#license)
 
 ## Introduction
 
@@ -40,6 +39,10 @@ Feel free to explore the [PDF Books](./pdf_books) directory and download the res
 ## Useful Links
 
 Discover additional resources and references related to coding, software development, and technology in [Useful links](./useful_links.md).
+
+## Tutorials
+
+Explore our [tutorials](./tutorials) to deepen your understanding of various programming concepts and technologies.
 
 ## Contributing
 
