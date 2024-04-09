@@ -10,6 +10,8 @@
 
 [ProgrammerHumor](https://www.reddit.com/r/ProgrammerHumor/)
 
+[Query your C code](https://hackaday.com/2024/04/08/query-your-c-code/)
+
 ## Models
 
 [PID Controllers in Unity3D](https://vazgriz.com/621/pid-controllers/)
