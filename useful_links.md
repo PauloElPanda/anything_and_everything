@@ -12,8 +12,17 @@
 
 [Query your C code](https://hackaday.com/2024/04/08/query-your-c-code/)
 
+[Unified Diagnostic Services (UDS) Support Library in C](https://github.com/openxc/uds-c)
+
 ## Models
 
 [PID Controllers in Unity3D](https://vazgriz.com/621/pid-controllers/)
 
 [Non-Euclidean Rendering Explained](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+[Formal Methods: Just Good Engineering Practice?](https://brooker.co.za/blog/2024/04/17/formal.html)
+
+## Team Management
+
+[Flow & Reflection: My Approach to Team Management](https://www.v01.io/posts/2024-management-flow/)
+
