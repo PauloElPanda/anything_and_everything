@@ -22,6 +22,8 @@
 
 [Formal Methods: Just Good Engineering Practice?](https://brooker.co.za/blog/2024/04/17/formal.html)
 
+[Gradient Descent Visualization App](https://github.com/lilipads/gradient_descent_viz)
+
 ## Team Management
 
 [Flow & Reflection: My Approach to Team Management](https://www.v01.io/posts/2024-management-flow/)
