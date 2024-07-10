@@ -24,6 +24,10 @@
 
 [Gradient Descent Visualization App](https://github.com/lilipads/gradient_descent_viz)
 
+## Hacks
+
+[John the Ripper password cracker](https://www.openwall.com/john/)
+
 ## Team Management
 
 [Flow & Reflection: My Approach to Team Management](https://www.v01.io/posts/2024-management-flow/)
