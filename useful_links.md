@@ -32,3 +32,9 @@
 
 [Flow & Reflection: My Approach to Team Management](https://www.v01.io/posts/2024-management-flow/)
 
+
+
+## To Sort
+https://hackaday.com/2025/02/25/import-gpu-python-programming-with-cuda/
+https://github.com/FFmpeg/asm-lessons/blob/main/lesson_01/index.md
+

@@ -4,10 +4,14 @@ Welcome to our Code Snippets and Resources Repository! This repository is dedica
 
 ## Table of Contents
 
-- [Introduction](#introduction)
-- [Code Snippets](#code-snippets)
-- [PDF Books](#pdf-books)
-- [Contributing](#contributing)
+- [Code Snippets \& Resources Repository](#code-snippets--resources-repository)
+  - [Table of Contents](#table-of-contents)
+  - [Introduction](#introduction)
+  - [Code Snippets](#code-snippets)
+  - [PDF Books](#pdf-books)
+  - [Useful Links](#useful-links)
+  - [Tutorials](#tutorials)
+  - [Contributing](#contributing)
 
 ## Introduction
 
@@ -51,6 +55,6 @@ We welcome contributions from the community! If you have a valuable code snippet
 1. Add your code snippet or PDF book to the appropriate directory.
 2. Commit your changes: `git commit -m "Add new snippet/book"`.
 3. Push to the branch: `git push origin main`.
-4. Send the team a Slack message ^^
+4. Send us a message ^^
 
 Happy coding!
