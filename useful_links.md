@@ -10,6 +10,8 @@
 
 [ProgrammerHumor](https://www.reddit.com/r/ProgrammerHumor/)
 
+[Hello world](https://thecoder08.github.io/hello-world.html)
+
 [Query your C code](https://hackaday.com/2024/04/08/query-your-c-code/)
 
 [Unified Diagnostic Services (UDS) Support Library in C](https://github.com/openxc/uds-c)
